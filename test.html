@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .task-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .task-card:hover {
+            background-color: lightgray;
+        }
+        #filter-btn {
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        #add-btn {
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="task-container">
+        <div class="task-card" data-priority="high" data-status="pending">
+            <h3>Complete Project Report</h3>
+        </div>
+        <div class="task-card" data-priority="low" data-status="completed">
+            <h3>Reply to Emails</h3>
+        </div>
+        <div class="task-card" data-priority="high" data-status="pending">
+            <h3>Review Code</h3>
+        </div>
+        <div class="task-card" data-priority="medium" data-status="pending">
+            <h3>Update Documentation</h3>
+        </div>
+    </div>
+    <button id="filter-btn">Show High Priority Only</button>
+    <button id="add-btn">Add New Task</button>
+    <script>
+
+
+        let filter_btn = document.getElementById("filter-btn")
+        let task_cards = document.querySelectorAll(".task-card")
+        filter_btn.addEventListener("click", function () {
+            task_cards.forEach((card) => {
+                let priority = card.getAttribute("data-priority")
+                if (priority == "high") {
+                    card.style.display = "block"
+                } else {
+                    card.style.display = "none"
+                }
+
+            })
+
+        })
+
+
+
+
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+Part C: JavaScript - Add New Task (7 marks)
+
+Write JavaScript code to implement the following:
+
+When the 'add-btn' button is clicked, create a new task card with:
+Class name 'task-card'
+data-priority set to 'medium'
+An h3 element inside with text 'New Task'
+Append this new task card to the task-container
+Your code must:
+
+Use document.getElementById to select the button and container
+Use addEventListener with 'click' event
+Use document.createElement to create new div and h3 elements
+Use classList.add to add the class name
+Use setAttribute to set the data-priority attribute
+Use innerText to set the h3 text
+Use appendChild to add the new card to the container

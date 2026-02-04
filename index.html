@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">
+        <div class="img">imge <span>Taskflow</span></div>
+      </div>
+      <div class="priority-div">
+        Filter by priority
+        <div class="priority green filter_priority" data-value="green"></div>
+        <div class="priority pink filter_priority" data-value="pink"></div>
+        <div class="priority blue filter_priority" data-value="blue"></div>
+        <div class="priority black filter_priority" data-value="black"></div>
+      </div>
+      <div class="buttons">
+        <button class="delete_task">Delete</button>
+        <button class="add_task">Add Task</button>
+        <!-- <button class="edit_task">Edit Task</button> -->
+      </div>
+    </nav>
+
+    <section id="task_list">
+   
+    </section>
+
+    <section id="new_ticket">
+      <div class="creat_ticket">
+        <span class="close"><i class="fa-solid fa-door-closed"></i></span>
+        <!-- move here -->
+        <div class="create_ticket_heading">
+          <h2>Create New Task</h2>
+          Enter your task description
+        </div>
+
+        <div class="create_ticket_task">
+          <textarea
+            id="task_details"
+            placeholder="Enter task details..."
+          ></textarea>
+        </div>
+
+        <div class="craete_ticket_priority">
+          Selecet priority of your Task
+          <div class="priority green select_priority" value="green"></div>
+          <div class="priority pink select_priority" value="pink"></div>
+          <div class="priority blue select_priority" value="blue"></div>
+          <div class="priority black select_priority" value="black"></div>
+        </div>
+        <div class="create_task_btn" id="shift_btn">
+          Enter shift to create task
+        </div>
+      </div>
+    </section>
+    <script src="./index.js"></script>
+  </body>
+</html>
